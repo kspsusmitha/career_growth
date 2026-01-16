@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "178067545045",
+    "firebase_url": "https://careerrecommandation-default-rtdb.firebaseio.com",
+    "project_id": "careerrecommandation",
+    "storage_bucket": "careerrecommandation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:178067545045:android:98702139be60712c773b5c",
+        "android_client_info": {
+          "package_name": "com.example.career_growth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8pCUMOfG5Mu5Sbj7hlnixRhYoUKjafWM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
